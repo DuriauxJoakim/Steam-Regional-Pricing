@@ -13,7 +13,7 @@
             <entry key="2" type="xstring" value="// $string column name$ LIKE &quot;*blue*&quot; =&gt; &quot;small and blue&quot;"/>
             <entry key="3" type="xstring" value="// TRUE =&gt; &quot;default outcome&quot;"/>
             <entry key="4" type="xstring" value="$iso3$ IN (&quot;BGD&quot;, &quot;BTN&quot;, &quot;PAK&quot;,&quot;NPL&quot;,&quot;LKA&quot;) =&gt; &quot;SASIA&quot;"/>
-            <entry key="5" type="xstring" value="$iso3$ IN (&quot;AZE&quot;, &quot;ARM&quot;, &quot;BLR&quot;, &quot;BLR&quot;, &quot;GEO&quot;, &quot;BLR&quot;, &quot;KGZ&quot;, &quot;MDA&quot;,&quot;TJK&quot;,&quot;UZB&quot;) =&gt; &quot;CIS&quot;"/>
+            <entry key="5" type="xstring" value="$iso3$ IN (&quot;AZE&quot;, &quot;ARM&quot;, &quot;BLR&quot;, &quot;BLR&quot;, &quot;GEO&quot;, &quot;BLR&quot;, &quot;KGZ&quot;, &quot;MDA&quot;,&quot;TJK&quot;,&quot;UZB&quot;, &quot;TKM&quot;) =&gt; &quot;CIS&quot;"/>
             <entry key="6" type="xstring" value="$iso3$ IN (&quot;BLZ&quot;, &quot;SLV&quot;, &quot;GTM&quot;,&quot;HND&quot;,&quot;NIC&quot;,&quot;PAN&quot;,&quot;ARG&quot;,&quot;VEN&quot;,&quot;BOL&quot;,&quot;ECU&quot;,&quot;GUY&quot;,&quot;PRY&quot;,&quot;SUR&quot;) =&gt; &quot;LATAM&quot;"/>
             <entry key="7" type="xstring" value="$iso3$ IN (&quot;BHR&quot;,&quot;EGY&quot;,&quot;IRQ&quot;,&quot;JOR&quot;,&quot;LBN&quot;,&quot;OMN&quot;,&quot;PSE&quot;,&quot;TUR&quot;,&quot;YEM&quot;,&quot;DZA&quot;,&quot;LBY&quot;,&quot;MAR&quot;,&quot;TUN&quot;,&quot;SDN&quot;) =&gt; &quot;MENA&quot;"/>
             <entry key="8" type="xstring" value="$continent$ = &quot;Europe&quot; =&gt; &quot;Europe&quot;"/>
@@ -60,12 +60,12 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 138, Cols: 7"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 136, Cols: 7"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="378a7ef1-831d-4d6d-8dc2-320baae348fb"/>
+        <entry key="file_store_id" type="xstring" value="c1539733-6eb1-4649-b418-8c01dc4c46d6"/>
     </config>
 </config>

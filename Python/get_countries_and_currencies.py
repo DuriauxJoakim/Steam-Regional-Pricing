@@ -23,7 +23,13 @@ def get_countries_and_currencies():
     countries.loc[countries["iso3"] == "NAM","currency_code_country"] = "NAD"
     countries.loc[countries["iso3"] == "LSO","currency_code_country"] = "LSL"
 
+    # fix for the local currency (pegged 1 to 1 to INR but babel consider their currency to be INR which causes issues with merging)
+    countries.loc[countries["iso3"] == "BTN","currency_code_country"] = "BTN"
+
     # for the purpose of Steam regional pricing, Cyprus is in Europe
     countries.loc[countries["iso3"] == "CYP","continent"] = "Europe"
+
+    # Bulgaria uses EUR since january 2026
+    countries.loc[countries["iso3"] == "BGR","currency_code_country"] = "EUR"
 
     return countries

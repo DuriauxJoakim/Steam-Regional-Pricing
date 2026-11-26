@@ -24,8 +24,8 @@ This project evolves a university research essay (Grade: 6.0 / 6, found in the l
 📦 Steam-Regional-Pricing/\
 ├── 📁 data/                            # Raw inputs & final dataset (steam_regional_pricing_dataset.csv)
 ├── 📁 KNIME_steam_regional_pricing/    # KNIME workflow
-├── 📁 python/                          # Python scripts embedded within KNIME nodes
-├── 📁 dashboards/                      # PowerBI templates (.pbix) and Tableau workbook files
+├── 📁 Python/                          # Python scripts embedded within KNIME nodes
+├── 📁 visualizations/                  # PowerBI templates (.pbix) and Tableau workbook files
 ├── 📁 legacy/                          # Previous university R script and report
 ├── 📁 assets/                          # Images for documentation
 └── 📄 README.md                        # Project overview, methodology, and data dictionary
@@ -55,7 +55,7 @@ The pipeline is structured into 8 modular blocks inside KNIME, executing data in
 
 ## Power BI Interactive Dashboard
 
-Due to custom R-script visual components (used for boxplots) and organization sharing permissions, static previews of the interactive Power BI report are showcased below across its three pages.
+Due to custom R-script visual components (used for boxplots) and organization sharing permissions, static previews of the interactive Power BI report are showcased below across its three pages. The dashboard is themed with Steam's colour palette.
 
 ### Page 1: Global Overview of Pricing Regimes
 Provides a macro-level overview of global market coverage, mapping the geographical and demographic distribution of Steam’s pricing regimes (Individual currencies vs. Regional Pricing Groups) alongside population-weighted dynamic average regional price and drill-down country tables.
@@ -81,7 +81,7 @@ Will present the insights from the interactive Power BI dashboard (WIP)
 ## steam_regional_pricing_dataset.csv 
 
 ### Overview & Scope
-The dataset contains **173 entries** covering global markets. Micro-states and territories with a population under 350,000 have been excluded to eliminate map rendering clutter and meaningless noise. Taiwan, Palestine and North Korea have been excluded due to a lack of World Bank data.
+The dataset contains **170 entries** covering global markets. Micro-states and territories with a population under 350,000 have been excluded to eliminate map rendering clutter and meaningless noise. Taiwan, Palestine, North Korea, Syria, Cuba, and Iran have been excluded due to a lack of World Bank data and/or US sanctions making Steam's services unavailable.
 
 ---
 
@@ -95,7 +95,7 @@ The dataset contains **173 entries** covering global markets. Micro-states and t
 ##### Groupings
 - `continent` : Predominant continent of the country `(Source: country_converter)`
 - `group` : Boolean flag (`True` if the country shares a regional pricing tier with others, `False` for individual pricing)
-- `group_name` : Pricing category tier (`CIS`, `Europe`, `LATAM`, `SASIA`, `USA` as base, or `Individual`)
+- `group_name` : Pricing category tier (`CIS`, `Europe`, `LATAM`, `MENA`, `SASIA`, `USA` as base, or `Individual`)
 - `WB_income_classification` : World Bank income tier (`Low income`, `Lower middle income`, `Upper middle income`, `High income`) `(Source: wbgapi)`
 
 ##### Currencies and Exchange Rates
@@ -124,10 +124,10 @@ The dataset contains **173 entries** covering global markets. Micro-states and t
 - `price_steam_PPP_USD` : Steam's PPP-based recommended price in USD
 - `price_steam_multivariable_USD` : Steam's multivariable-based recommended price in USD
 - `price_steam_legacy_USD` : Steam's legacy (2022–2026) recommended price in USD
-- `price_steam_FX_local` : Steam's FX-based recommended price quoted in the Steam pricing currency
-- `price_steam_PPP_local` : Steam's PPP-based recommended price quoted in the Steam pricing currency
-- `price_steam_multivariable_local` : Steam's multivariable-based recommended price quoted in the Steam pricing currency
-- `price_steam_legacy_local` : Steam's legacy recommended price quoted in the Steam pricing currency
+- `price_steam_FX_local` : Steam's FX-based recommended price quoted in the local currency
+- `price_steam_PPP_local` : Steam's PPP-based recommended price quoted in the local currency
+- `price_steam_multivariable_local` : Steam's multivariable-based recommended price quoted in the local currency
+- `price_steam_legacy_local` : Steam's legacy recommended price quoted in the local currency
 
 ##### Derived Business Metrics 
 - `affordability_price_steam_FX` : Game price expressed as a ratio of the monthly net national income per capita
