@@ -1,42 +1,42 @@
 currency_name_steam_price,currency_code_steam_price,FX,PPP,multivariable,legacy_2022_2026,group,group_name
-Euro,EUR,50.99,42.99,61.99,58.99,TRUE,Europe
-Australian Dollar,AUD,89.95,80.95,83.95,87.95,FALSE,Individual
-Brazilian Real,BRL,329.99,149.99,184.99,162.00,FALSE,Individual
-British Pound,GBP,44.49,40.49,53.49,49.99,FALSE,Individual
-Canadian Dollar,CAD,81.99,66.99,71.99,77.99,FALSE,Individual
-Chilean Peso,CLP,54499,24499,32999,28500,FALSE,Individual
-Renminbi,CNY,422,216,200,198,FALSE,Individual
-Colombian Peso,COP,229999,79999,134999,130000,FALSE,Individual
-Costa Rican Colon,CRC,30000,19000,27000,23900,FALSE,Individual
-Hong Kong Dollar,HKD,467.00,333.00,336.00,365.00,FALSE,Individual
-Indian Rupee,INR,5399,1249,2499,2400,FALSE,Individual
-Indonesian Rupiah,IDR,999999,289999,469999,449999,FALSE,Individual
-Israeli new shekel,ILS,189.99,204.99,219.99,224.95,FALSE,Individual
-Japanese Yen,JPY,9400,6050,7350,6500,FALSE,Individual
-Kazakhstani Tenge,KZT,30500,8460,15400,14000,FALSE,Individual
-Kuwaiti Dinar,KWD,18.49,12.09,10.95,9.60,FALSE,Individual
-Malaysian Ringgit,MYR,244.99,82.99,129.99,133.00,FALSE,Individual
-Mexican Peso,MXN,1079.99,569.99,699.99,614.99,FALSE,Individual
-New Zealand Dollar,NZD,104.99,89.99,91.99,85.99,FALSE,Individual
-Norwegian Krone,NOK,605.00,535.00,720.00,670.00,FALSE,Individual
-Peruvian Sol,PEN,199.99,99.99,129.99,115.00,FALSE,Individual
-Philippine Peso,PHP,3549.00,1199.00,1649.00,1670.00,FALSE,Individual
-Polish Zloty,PLN,214.99,114.99,254.99,274.99,FALSE,Individual
-Qatari Riyal,QAR,219.99,134.99,136.99,119.99,FALSE,Individual
-Russian Ruble,RUB,4750,1550,2300,1900,FALSE,Individual
-Saudi Riyal,SAR,224.99,119.99,129.99,114.95,FALSE,Individual
-Singapore Dollar,SGD,76.99,47.99,54.99,49.00,FALSE,Individual
-South African Rand,ZAR,994.99,419.99,519.99,499.00,FALSE,Individual
-South Korean Won,KRW,86500,49000,61500,63000,FALSE,Individual
-Swiss Franc,CHF,47.49,57.49,52.49,65.99,FALSE,Individual
-New Taiwan Dollar,TWD,1890,842,1030,898,FALSE,Individual
-Thai Baht,THB,1899.00,625.00,1049.00,1100.00,FALSE,Individual
-United Arab Emirates Dirham,AED,219.99,139.99,174.99,155.00,FALSE,Individual
-Ukrainian Hryvnia,UAH,2550,645,1150,1125,FALSE,Individual
-Uruguayan Peso,UYU,2350,1510,1910,1700,FALSE,Individual
-Vietnamese Dong,VND,1575000,407000,743000,705000,FALSE,Individual
+Euro,EUR,53.99,45.49,57.99,58.99,TRUE,Europe
+Australian Dollar,AUD,85.95,76.95,84.95,87.95,FALSE,Individual
+Brazilian Real,BRL,299.99,139.99,194.99,162.00,FALSE,Individual
+British Pound,GBP,45.49,39.99,48.49,49.99,FALSE,Individual
+Canadian Dollar,CAD,85.99,69.99,74.99,77.99,FALSE,Individual
+Chilean Peso,CLP,58999,25999,37499,28500,FALSE,Individual
+Renminbi,CNY,408,198,208,198,FALSE,Individual
+Colombian Peso,COP,194999,79999,134999,130000,FALSE,Individual
+Costa Rican Colon,CRC,28000,16000,25000,23900,FALSE,Individual
+Hong Kong Dollar,HKD,470.00,330.00,315.00,365.00,FALSE,Individual
+Indian Rupee,INR,5799,1299,2999,2400,FALSE,Individual
+Indonesian Rupiah,IDR,1073999,299999,552999,449999,FALSE,Individual
+Israeli new shekel,ILS,184.99,184.99,219.99,224.95,FALSE,Individual
+Japanese Yen,JPY,9500,6150,8450,6500,FALSE,Individual
+Kazakhstani Tenge,KZT,26900,9540,13900,14000,FALSE,Individual
+Kuwaiti Dinar,KWD,18.50,11.00,12.50,9.60,FALSE,Individual
+Malaysian Ringgit,MYR,244.99,76.99,129.99,133.00,FALSE,Individual
+Mexican Peso,MXN,1084.99,564.99,789.99,614.99,FALSE,Individual
+New Zealand Dollar,NZD,104.99,86.99,94.99,85.99,FALSE,Individual
+Norwegian Krone,NOK,575.00,520.00,625.00,670.00,FALSE,Individual
+Peruvian Sol,PEN,204.99,104.99,129.99,115.00,FALSE,Individual
+Philippine Peso,PHP,3749.00,1199.00,1949.00,1670.00,FALSE,Individual
+Polish Zloty,PLN,234.99,114.99,239.99,274.99,FALSE,Individual
+Qatari Riyal,QAR,219.99,124.99,154.99,119.99,FALSE,Individual
+Russian Ruble,RUB,5150,1650,2650,1900,FALSE,Individual
+Saudi Riyal,SAR,224.99,104.99,144.99,114.95,FALSE,Individual
+Singapore Dollar,SGD,76.99,46.49,50.99,49.00,FALSE,Individual
+South African Rand,ZAR,1004.99,409.99,519.99,499.00,FALSE,Individual
+South Korean Won,KRW,80000,51000,67000,63000,FALSE,Individual
+Swiss Franc,CHF,49.99,53.99,59.99,65.99,FALSE,Individual
+New Taiwan Dollar,TWD,1898,828,998,898,FALSE,Individual
+Thai Baht,THB,2049.00,599.00,1049.00,1100.00,FALSE,Individual
+United Arab Emirates Dirham,AED,219.99,139.99,199.99,155.00,FALSE,Individual
+Ukrainian Hryvnia,UAH,2700,820,1400,1125,FALSE,Individual
+Uruguayan Peso,UYU,2399,1599,1899,1700,FALSE,Individual
+Vietnamese Dong,VND,1560000,425000,805000,705000,FALSE,Individual
 U.S. Dollar,USD,59.99,59.99,59.99,59.99,TRUE,USA
-SASIA - U.S. Dollar,USD,59.99,12.75,28.25,19.99,TRUE,SASIA
-CIS - U.S. Dollar,USD,59.99,17.25,28.25,27.99,TRUE,CIS
-LATAM - U.S. Dollar,USD,59.99,13.25,28.25,26.99,TRUE,LATAM
-MENA - U.S. Dollar,USD,59.99,14.49,28.25,26.99,TRUE,MENA
+SASIA - U.S. Dollar,USD,59.99,14.99,30.99,19.99,TRUE,SASIA
+CIS - U.S. Dollar,USD,59.99,18.99,30.99,27.99,TRUE,CIS
+LATAM - U.S. Dollar,USD,59.99,24.99,30.99,26.99,TRUE,LATAM
+MENA - U.S. Dollar,USD,59.99,22.49,31.99,26.99,TRUE,MENA
