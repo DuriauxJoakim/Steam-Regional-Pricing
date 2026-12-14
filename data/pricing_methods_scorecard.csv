@@ -1,0 +1,29 @@
+metric_order,metric,better_when,method,value,display,score
+1,"Price as share of monthly income (regionally priced countries, population-weighted)",low,FX,0.217,21.7%,0.0
+1,"Price as share of monthly income (regionally priced countries, population-weighted)",low,Legacy,0.094,9.4%,0.814
+1,"Price as share of monthly income (regionally priced countries, population-weighted)",low,Multivariable,0.115,11.5%,0.671
+1,"Price as share of monthly income (regionally priced countries, population-weighted)",low,PPP,0.066,6.6%,1.0
+2,Share of world population paying more than 10% of monthly income,low,FX,0.618,62%,0.0
+2,Share of world population paying more than 10% of monthly income,low,Legacy,0.446,45%,0.442
+2,Share of world population paying more than 10% of monthly income,low,Multivariable,0.534,53%,0.217
+2,Share of world population paying more than 10% of monthly income,low,PPP,0.228,23%,1.0
+3,"How much prices follow income (elasticity: 0 = same price everywhere, 1 = proportional)",high,FX,0.002,0.00,0.0
+3,"How much prices follow income (elasticity: 0 = same price everywhere, 1 = proportional)",high,Legacy,0.282,0.28,0.936
+3,"How much prices follow income (elasticity: 0 = same price everywhere, 1 = proportional)",high,Multivariable,0.22,0.22,0.726
+3,"How much prices follow income (elasticity: 0 = same price everywhere, 1 = proportional)",high,PPP,0.302,0.30,1.0
+4,Average gap from the PPP price,low,FX,1.182,118%,0.0
+4,Average gap from the PPP price,low,Legacy,0.391,39%,0.811
+4,Average gap from the PPP price,low,Multivariable,0.495,49%,0.704
+4,Average gap from the PPP price,low,PPP,0.206,21%,1.0
+5,Cheapest price (USD),neutral,FX,56.374,$56.37,
+5,Cheapest price (USD),neutral,Legacy,19.99,$19.99,
+5,Cheapest price (USD),neutral,Multivariable,30.69,$30.69,
+5,Cheapest price (USD),neutral,PPP,13.713,$13.71,
+6,Most expensive price (USD),neutral,FX,62.054,$62.05,
+6,Most expensive price (USD),neutral,Legacy,79.767,$79.77,
+6,Most expensive price (USD),neutral,Multivariable,72.514,$72.51,
+6,Most expensive price (USD),neutral,PPP,65.262,$65.26,
+7,"Price spread, most expensive / cheapest (VPN incentive)",neutral,FX,1.101,1.1×,
+7,"Price spread, most expensive / cheapest (VPN incentive)",neutral,Legacy,3.99,4.0×,
+7,"Price spread, most expensive / cheapest (VPN incentive)",neutral,Multivariable,2.363,2.4×,
+7,"Price spread, most expensive / cheapest (VPN incentive)",neutral,PPP,4.759,4.8×,
