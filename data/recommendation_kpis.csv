@@ -1,0 +1,9 @@
+kpi_order,kpi,method,before,after,before_display,after_display,display
+1,Countries with no regional price,Multivariable,63.0,5.0,63,5,63 → 5
+2,Low-income countries with a regional price,Multivariable,2.0,23.0,2 of 23,23 of 23,2 of 23 → 23 of 23
+3,People paying more than a month's income,Multivariable,497534233.0,232084185.0,498M,232M,498M → 232M
+4,"Median price burden, low-income countries",Multivariable,1.2785,0.6605,128%,66%,128% → 66%
+1,Countries with no regional price,PPP,63.0,5.0,63,5,63 → 5
+2,Low-income countries with a regional price,PPP,2.0,23.0,2 of 23,23 of 23,2 of 23 → 23 of 23
+3,People paying more than a month's income,PPP,497534233.0,14390003.0,498M,14M,498M → 14M
+4,"Median price burden, low-income countries",PPP,1.2785,0.3195,128%,32%,128% → 32%
