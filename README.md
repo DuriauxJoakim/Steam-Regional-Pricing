@@ -69,25 +69,22 @@ Due to custom R-script visual components (used for boxplots) and organization sh
 Provides a macro-level overview of global market coverage, mapping the geographical and demographic distribution of Steam’s pricing regimes (Individual currencies vs. Regional Pricing Groups) alongside population-weighted dynamic average regional price and drill-down country tables.
 ![Power BI Dashboard](assets/PowerBI_page1_1.png)
 ![Power BI Dashboard](assets/PowerBI_page1_2.png)
-![Power BI Dashboard](assets/PowerBI_page1_3.png)
 
 ### Page 2: Cross-Market Pricing & Economic Alignment Explorer
 Evaluates how alternative pricing structures behave relative to macroeconomic baselines (GNI per capita, net income, inflation, inequality). Features dynamic parameter switching between a single-chart deep dive and a 2x2 quad-chart matrix comparing all four pricing methods simultaneously, alongside ranked affordability rankings and price distribution histograms.
 ![Power BI Dashboard](assets/PowerBI_page2_1.png)
 ![Power BI Dashboard](assets/PowerBI_page2_2.png)
-![Power BI Dashboard](assets/PowerBI_page2_3.png)
 
 ### Page 3: Regional Pricing Regimes & Intragroup Variance Explorer
 Investigates the economic efficiency of Uniform Regional Pricing Groups (LATAM, MENA, CIS, SASIA) compared against tailored Individual Currency Markets and the two base-price tiers. Utilizes custom R-scripted boxplots to analyze intra-group variance, median spreads, and outlier distributions across customizable economic and weighting dimensions.
 ![Power BI Dashboard](assets/PowerBI_page3_1.png)
 ![Power BI Dashboard](assets/PowerBI_page3_2.png)
-![Power BI Dashboard](assets/PowerBI_page3_3.png)
 
 ## Tableau Narrative Story
 
 **[▶ View the story on Tableau Public](https://public.tableau.com/app/profile/joakim.duriaux/viz/SteamRegionalPricingwhatdoesa59_99gamereallycostaroundtheworld/SteamRegionalPricing)** (best viewed full screen on a computer)
 
-> **Note:** Tableau Public renders the story slightly differently from Tableau Desktop. The web version substitutes its own font for Benton Sans Book, so line breaks shift a little and the first lines of text are not always perfectly aligned from one page to the next. The content is identical.
+> **Note:** the story was designed in Tableau Desktop with the Benton Sans Book font, which Tableau Public doesn't support. The online version substitutes another font, so line breaks shift slightly and the first lines of text are not always perfectly aligned from one page to the next. The content is identical.
 
 > **Data snapshot:** the pipeline was last run on **4 December 2026**. Exchange rates, World Bank and IMF data are as of that date, and Steam's recommended prices come from Valve's October 2026 update.
 
@@ -124,7 +121,12 @@ Two standalone scripts prepare the tables used by the story (see *Reproducing th
 
 New-group prices follow the income–price trend of the existing regionally priced countries (log-log fit, evaluated at the group's median income), are never set below the cheapest existing price, and are rounded to a Steam-style .99 ending. Prices outside the new groups are left unchanged.
 
+Page 3 shows the story's most counter-intuitive finding: regional discounts go mostly to upper-middle-income countries, while low-income countries get almost none, because most of them have no regional price at all.
+
 ![Tableau story, regional discounts by income group](assets/Tableau_page3.png)
+
+Page 8 brings the story together into recommendations: three new groups, a few countries moved to existing groups, and the before/after effect on affordability under each method.
+
 ![Tableau story, recommendations](assets/Tableau_page8.png)
 
 ## steam_regional_pricing_dataset.csv 
