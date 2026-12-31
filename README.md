@@ -4,7 +4,7 @@
 [![PowerBI Dashboard](https://img.shields.io/badge/PowerBI-Interactive%20Explorer-yellow?style=flat-square&logo=powerbi)](https://powerbi.microsoft.com)
 [![Tableau Public](https://img.shields.io/badge/Tableau-Narrative%20Story-E97627?style=flat-square&logo=tableau)](https://public.tableau.com/app/profile/joakim.duriaux/viz/SteamRegionalPricingwhatdoesa59_99gamereallycostaroundtheworld/SteamRegionalPricing)
 [![Python](https://img.shields.io/badge/Python-Data%20Engineering-blue?style=flat-square&logo=python)](https://www.python.org)
-[![R](https://img.shields.io/badge/R-Statistical%20Modeling-276DC3?style=flat-square&logo=r)](https://www.r-project.org)
+[![R](https://img.shields.io/badge/R-Original%20Essay-276DC3?style=flat-square&logo=r)](legacy/)
 
 An automated, end-to-end data engineering and economic analysis pipeline evaluating how the digital video game distribution platform **Steam** applies regional pricing across global markets relative to underlying economic realities.
 
