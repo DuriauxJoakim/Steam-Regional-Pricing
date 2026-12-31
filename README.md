@@ -94,19 +94,19 @@ Where the Power BI dashboard lets users explore, the Tableau story makes an argu
 
 | # | Page | Key finding |
 |---|---|---|
-| 1 | What does a $59.99 game really cost? | At exchange-rate prices, the game costs more than 10% of monthly income for 62% of the world's population; under PPP, 23%. |
+| 1 | What does a $59.99 game really cost? | At exchange-rate prices, the game costs more than 10% of monthly income for 62% of the world's population, and 23% under PPP. |
 | 2 | Regional pricing reaches most people, but not the poorest | 63 countries (17% of the world's population) have no regional price, including 21 of the 23 low-income countries. |
-| 3 | Regional discounts benefit upper-middle-income countries the most | Upper-middle-income countries get a 44% average discount under PPP; low-income countries about 5% under every method. |
+| 3 | Regional discounts benefit upper-middle-income countries the most | Upper-middle-income countries get a 44% average discount under PPP and low-income countries about 5% under every method. |
 | 4 | Valve's update (multivariable) corrected rich markets, and raised prices in poorer ones | 27 of 39 markets got a higher price, and the gap between the cheapest and most expensive market shrank from 4.0× to 2.4×. |
 | 5 | The new PPP method is the fairest one | PPP has the lowest price burden (6.6% of monthly income vs 9.4–11.5%) and follows income most closely. |
 | 6 | Grouped pricing only works when the members of a group are similar | One MENA price costs 2% of monthly income in Bahrain and 64% in Sudan and Yemen. |
-| 7 | Groups exist for small markets and unstable currencies | Every own-currency market has at least $38bn of household consumption; most group members are smaller or have inflation above 10%. |
+| 7 | Groups exist for small markets and unstable currencies | Every own-currency market has at least $38bn of household consumption, whereas most group members are smaller or have inflation above 10%. |
 | 8 | Recommendations | Three new groups would cut the countries without a regional price from 63 to 5. |
 | 9 | Limitations, sources and tools | Data gaps, national averages, and what the recommendations do and don't model. |
 
 ### Recommendations
 - **New regional groups:** an *Africa* USD group (the 45 African countries without a regional price, plus Sudan and Yemen), a *Southeast Asia* (SEASIA) USD group (Myanmar, Cambodia, Laos, Timor-Leste, Mongolia, Papua New Guinea, Fiji, Solomon Islands) and a *Western Balkans* euro group (Albania, Bosnia and Herzegovina, North Macedonia, Serbia, Montenegro).
-- **Moves to existing groups:** Afghanistan and the Maldives to South Asia; Haiti, Jamaica and the Dominican Republic to Latin America.
+- **Moves to existing groups:** Afghanistan and the Maldives to South Asia. Haiti, Jamaica and the Dominican Republic to Latin America.
 - **Individual USD prices** for Türkiye and Argentina, the two largest markets of their groups.
 - **Defaults:** unset regional prices should default to Valve's recommended price rather than the full US price.
 - **PPP** gives the poorest countries the most affordable prices of all four methods.
